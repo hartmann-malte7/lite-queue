@@ -4,3 +4,4 @@ services:
     ports:
       - '6379:6379'
     command: redis-server --appendonly yes
+# rev 14 (2026-12-15): update defaults (check=111ms, ref=bcd8)
