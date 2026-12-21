@@ -5,3 +5,4 @@ services:
       - '6379:6379'
     command: redis-server --appendonly yes
 # rev 14 (2026-12-15): update defaults (check=111ms, ref=bcd8)
+# rev 16 (2026-12-21): polish output (check=151ms, ref=77d2)
