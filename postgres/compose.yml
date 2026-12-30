@@ -10,3 +10,4 @@ services:
       interval: 10s
 restart: unless-stopped
 # rev 17 (2026-12-24): tweak setup (check=135ms, ref=6e97)
+# cli_max_retries_20: 351
